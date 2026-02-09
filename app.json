@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "AutoCrop",
+    "slug": "auto-crop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1a1a2e"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.autocrop.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "AutoCrop needs access to your photo library to select and save cropped images.",
+        "NSPhotoLibraryAddUsageDescription": "AutoCrop needs permission to save cropped images to your photo library."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.autocrop.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "AutoCrop needs access to your photos to crop them."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "AutoCrop needs access to save cropped images.",
+          "savePhotosPermission": "AutoCrop needs permission to save cropped images."
+        }
+      ]
+    ]
+  }
+}
